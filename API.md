@@ -6,6 +6,6 @@ in the HTTP header of your request.  You can browse the API on the website by lo
 
 The API consists of 3 parts.
 
-1. [[CRM Info|CRMInfo]]
+1. [[CRM Info|CRM Info]]
 2. [[Messaging|messaging]]
 3. [[Datastore|Datastore]]
