@@ -8,7 +8,7 @@ Required
 Installation
 ---------
 1. `git clone https://github.com/CMU-Robotics-Club/RCCentrum`
-2. Create file crm/settings.py and override 'databases' to the correct database, username, and password and 'SECRET_KEY'
+2. Create file crm/settings.py and override `databases` to the correct `NAME`, `USER`, and `PASSWORD` and `SECRET_KEY`
 3. `./manage.py migrate`
 4. `./manage.py runserver`
 5. go to localhost:8000/
