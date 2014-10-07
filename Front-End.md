@@ -1,6 +1,6 @@
 Folders of interest:
  - `templates/`
- - '<app name>/templates/<app name>/'
+ - '<app name>/templates/<app name>'
  - `static/`
 
 
