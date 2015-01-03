@@ -1,7 +1,10 @@
-This repository consists of the CRM system, front-end website, and Roboclub API.
+This repository contains the source code for <https://www.roboticsclub.org/>.
 
-[[Setup]]
+*Note: everyone should read [[Getting Started: For Members]] first.*
 
-[[Front End]]
 
-[[Back End]]
+
+* [[Getting Started: For Members]]
+* [[Getting Started: For Officers]]
+* [[Getting Started: API]]
+* [[Getting Started: Development]]
