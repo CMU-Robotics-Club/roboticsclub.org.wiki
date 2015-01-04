@@ -1,6 +1,6 @@
 This repository contains the source code for <https://www.roboticsclub.org/>.
 
-*Note: everyone should read [[Getting Started: For Members]] first.*
+*Note: regardless of who you are, you should read [[Getting Started: For Members]] first.*
 
 
 
