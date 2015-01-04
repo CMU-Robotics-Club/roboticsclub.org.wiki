@@ -29,10 +29,15 @@ When viewing the page where you can edit your information, as described above, o
 
 ## Creating a Project
 ### Overview
-By clicking on `Projects` on the left hand side you will see a list of projects you are considered a leader of.  To create a project click the `New Project` button in the upper-right corner of the page.  Do not worry about making sure your project information is perfect before `Save` as you can edit this information later.  If you have completed all fields and would like your project to be displayed on the website please email officers.  If everything looks fine an officer will set your project as viewable, where it will then be viewable by everyone at <https://roboticsclub.org/projects/>.  You can edit your project's information even after it is set to displayable.  If you would like to have your project removed for whatever reason please contact officers.
+By clicking on `Projects` on the left hand side you will see a list of projects you are considered a leader of.  To create a project click the `New Project` button in the upper-right corner of the page.  Do not worry about making sure your project information is perfect before `Save` as you can edit this information later.  If you have completed all fields and would like your project to be displayed on the website please email officers.  If everything looks fine an officer will set your project as viewable, where it will then be viewable by everyone at <https://roboticsclub.org/projects/>.  You can edit your project's information even after it is set to displayable.  If you would like to have your project removed, for whatever reason, please contact officers.
 
 ### Generating a Project Label
-Similiar to 
+On the page where you can edit your project's information, similar to the section titled "Generating a Personal Project Label", there will be a button `Create Project Label`.  Please print this and attach it to all storage left in the club that belongs to your project.  This label is also accessible from the public project page, if you project is set to viewable as described above, thus all project members(not just leaders) can label boxes appropriately.
 
 ## Channels
 ### Overview
+Channels are the means by which users to projects(UTP) and projects to projects(PTP) can interact with one another.  They are described in greater detail at [Getting Started: ](Getting Started: ) however since they are accessible by all members they are briefly mentioned here.  Channels can be written and read to by any user(using the Admin interface) or project(using the API).  The purpose of channels is to provide a lightweight generic system that data can be exchanged through whether the host system is a browser, Arduino, Embedded Linux board, etc.  For example, any value the `clock` channel is set to will be flashed on the clock.  Please consult each channel's `description` field for details about what each project reading or writing to the channel is using it for.  
+
+##API Request Log
+### Overview
+For more details please visit [Getting Started: ](Getting Started: ).  Whenever a *special request* is made to the API such as a RFID or Magnetic Lookup, or User Email it is logged via an APIRequest object.  You may have noticed one of the fields when viewing your user information is `Club Activity` which displayed your most recent events in the club.  Here all the events are shown.
