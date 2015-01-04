@@ -4,15 +4,17 @@ This project(Django design) was originally started by the Tooltron team(Julian B
 
 Early Fall 2014 Brent Strysko saw this system as an opportunity to work towards solving several goals listed below:
 
-* Have more than just officers build "infrastructure" for the club (ex. Tooltron, clock, etc)
+* Have more than just officers build "infrastructure" for the club (ex. Tooltron, Quotetron, Windowtron, clock, etc.).
 * Infrastructure projects, unlike other projects are by design in the "always-on" state.  There should be an easy way to programmatically interact with these projects.
-* Lower the barrier to entry for new members to feel they are building something useful.  Blinking an LED on an Arduino is a good starting point but wouldn't having a message be spoken on the club speakers be cooler if it was controlled by an Arduino with the same level of complexity as a blinking LED.
-* Lower the barrier to entry for communication between users to projects(UTP) and projects to projects(PTP)
-* Allow club related data to be easily programmatically accessible to allow more members to be inspired to build more types of unique systems
-* Allow club information to easily be updated but also organized(not just a wiki list)
+* Lower the barrier to entry for new members to feel they are building something interesting.  Blinking an LED on an Arduino is a good starting point but wouldn't having a message be spoken on the club speakers be more interesting if it was controlled by an Arduino with the same level of complexity as blinking a LED?
+* Lower the barrier to entry for communication between users to projects(UTP) and projects to projects(PTP) so projects can build on top of each other without having to worry about the infrastructure allowing them to do so.
+* Allow club related data to be easily programmatically accessible to allow more members to be inspired to build more types of unique systems.
+* Allow club information to easily be updated but also organized(not just a wiki list).
 
-As he started developing the project to accomplish these goals he was advised to also build a new website, one that could easily be updated as the current website could not be edited without SSHing into Roboclub8.  Since the website could use the same data already exposed by the CRM system this was a logical choice.  On November 1st 2014 the old website was replaced with this system.
+As he started developing the project to accomplish these goals he was advised to also expand it to a new website, one that could easily be updated as the current website at the time could not be edited easily.  Since the website could use the same data already exposed by the CRM system, this was a logical choice.  On November 1st 2014 the old website was replaced with this system.
 
 # Current Mission
 
-This project's purpose is to lower the barrier to entry to creating a "connected club".  
+This project's purpose is to easily enable a "connected club".  There are dozens of technologies being used by projects at any given time.  Technologies and designs go in and out of use and style frequently.  For this reason this project aims to be specific enough to allow projects and users to all communicate easily but generic enough such that what is provided supports everyone's needs.  This is accomplished by providing a REST API accessible from any internet connected device.  At the time of this writing with both Python and Arduino bindings available communication with other Roboclub projects is as simple as a few lines of code.
+
+For more details check out [[Getting Started: API]].
