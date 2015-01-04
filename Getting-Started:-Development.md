@@ -1,12 +1,10 @@
-Required
----------
+# Required
 1. python3.4
 2. MySQL Server
 3. git
 4. pip(3.4)
 
-Installation
----------
+# Installation
 1. `git clone https://github.com/CMU-Robotics-Club/roboticsclub.org`
 2. `cd RCCentrum/`
 3. `pip3.4 install -r requirements.txt`
@@ -18,7 +16,7 @@ Installation
 
 
 
-# Front-End: folders of interest:
+# Front-End: folders of interest
  - `templates/`
  - `<app name>/templates/<app name>/`
  - `static/`
