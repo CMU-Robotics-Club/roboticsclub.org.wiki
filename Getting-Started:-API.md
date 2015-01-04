@@ -5,7 +5,8 @@ The API exposes REST endpoints for various features.  The API is self documented
 
 *Note: you must first be logged in if not already by visiting <https://roboticsclub.org/admin/> to view the API.*
 
-Logging in as a User 
+
+The purpose of 
 
 # Endpoints
 # API Bindings
