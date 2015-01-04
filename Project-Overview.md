@@ -7,9 +7,9 @@ Early Fall 2014 Brent Strysko saw this system as an opportunity to work towards 
 * Have more than just officers build "infrastructure" for the club (ex. Tooltron, Quotetron, Windowtron, clock, etc.).
 * Infrastructure projects, unlike other projects are by design in the "always-on" state.  There should be an easy way to programmatically interact with these projects.
 * Lower the barrier to entry for new members to feel they are building something interesting.  Blinking an LED on an Arduino is a good starting point but wouldn't having a message be spoken on the club speakers be more interesting if it was controlled by an Arduino with the same level of complexity as blinking a LED?
-* Lower the barrier to entry for communication between users to projects(UTP) and projects to projects(PTP) so projects can build on top of each other without having to worry about the infrastructure allowing them to do so.
+* Lower the barrier to entry for communication between users to projects(UTP) and projects to projects(PTP) so projects can build on top of each other without having to worry about the infrastructure allowing them to do so.  There are a few commercial services that offer useful features related to this point, however at the time of this project's design and writing they either have limitations that are too complex for a micro-controller to process, $$$ after certain amount of activity, limited free features, etc.
 * Allow club related data to be easily programmatically accessible to allow more members to be inspired to build more types of unique systems.
-* Allow club information to easily be updated but also organized(not just a wiki list).
+* Allow club information to easily be updated but also organized(not just a wiki list) allowing above projects and services to make use of it.
 
 As he started developing the project to accomplish these goals he was advised to also expand it to a new website, one that could easily be updated as the current website at the time could not be edited easily.  Since the website could use the same data already exposed by the CRM system, this was a logical choice.  On November 1st 2014 the old website was replaced with this system.
 
