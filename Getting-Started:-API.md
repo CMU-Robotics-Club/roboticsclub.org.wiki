@@ -6,7 +6,7 @@ The API exposes REST endpoints for various features.  The API is self documented
 *Note: you must first be logged in if not already by visiting <https://roboticsclub.org/admin/> to view the API.*
 
 
-The purpose of 
+The purpose of web-viewable API is for documentation reasons only.  It would not be useful if an API Client had to parse through HTML to get the data.
 
 # Endpoints
 # API Bindings
