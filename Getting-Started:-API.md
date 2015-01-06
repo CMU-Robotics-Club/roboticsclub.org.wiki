@@ -21,7 +21,7 @@ User credentials can be used to browse the API and interact with it from a brows
 
 # Channels
 ## Creating a Channel
-Channels can only be created through the Admin interface.  Each channel `name` must be unique.
+Channels can only be created through the Admin interface.  Each channel `name` must be unique.  Provide a `description` so other users & projects know what to expect from reading your channel or what to write to it.
 
 ## Writing to a Channel
 ### Admin
