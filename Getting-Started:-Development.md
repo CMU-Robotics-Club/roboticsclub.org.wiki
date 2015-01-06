@@ -1,7 +1,7 @@
 **Note: This tutorial describes development for the Django application.  For information on how to use the website or API please consult the other tutorials.**
 
 
-**  This tutorial is not done.  If you are interested in helping to develop this project contact Brent Strysko.**
+**This tutorial is not done.  If you are interested in helping to develop this project contact Brent Strysko.**
 
 # Required
 1. python3.4
