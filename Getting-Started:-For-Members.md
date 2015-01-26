@@ -26,8 +26,16 @@ If you click on your Username(Andrew ID) you will be brought to a form where you
 
 Below a few main fields are pointed out:
 
-* **magnetic** - If you wish to provide this, you will be able to use club services that use magnetic ID lookup.  This number is listed on the top right of your Student ID.  Note: you must enter your magnetic ID before using the CardReader Project which allows you to use RFID lookup services.  **NOTE: only you can view this field, officers cannot view anyone else's magnetic ID but their own**
+* **magnetic** - If you wish to provide this, you will be able to use club services that use magnetic ID lookup.  This number is listed on the top right of your Student ID.  
+
+![image](https://libwebspace.library.cmu.edu/libraries-and-collections/Services/find-pin-faq.gif)
+
+Note: you must enter your magnetic ID before using the CardReader Project which allows you to use RFID lookup services.  **NOTE: only you can view this field, officers cannot view anyone else's magnetic ID but their own**
 * **rfid** -  If you wish to provide this, you will be able to use club services that use RFID lookup.  Although this field is editable you can only obtain your RFID by using an RFID reader as it is not listed anywhere in textual form.  For this reason, the CardReader Project is offered which uses your Magnetic ID to update your account's RFID when you swipe your card in it.
+
+![image](https://cloud.githubusercontent.com/assets/595943/5910769/de118672-a58b-11e4-819d-91112e561f21.png)
+
+
 * **cell** - If you wish to provide this, officers will only contact you if there is an issue with something you are keeping in the club (such as a box with your name left in the middle of the table or you long graduated and left your stuff in the club)
 
 ### Generating a Personal Project Label
