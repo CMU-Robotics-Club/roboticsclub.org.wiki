@@ -22,6 +22,8 @@ By clicking on `Authentication and Authorization` on the left hand side you will
 
 If you click on your Username(Andrew ID) you will be brought to a form where you can edit certain information about yourself.
 
+*If you do not have a RFID enabled Student ID card please contact officers to receive a separate RFID card.*
+
 ![image](https://cloud.githubusercontent.com/assets/595943/5910331/ef16b0a0-a586-11e4-8c32-f99a4a282aa2.png)
 
 Below a few main fields are pointed out:
