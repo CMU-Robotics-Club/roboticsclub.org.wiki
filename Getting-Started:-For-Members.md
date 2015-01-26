@@ -6,7 +6,7 @@ You may have noticed when first signing up to join the Robotics Club an officer 
 ## Overview
 Once you successfully log in you are redirected to the Admin homepage.  It should look something like the following:
 
-TODO
+![image](https://cloud.githubusercontent.com/assets/595943/5910133/18a63e38-a585-11e4-8639-9db924c6eacd.png)
 
 **Note: What you see in your browser now and for the rest of these tutorials may have more or less information depending upon if you are an officer, if you have already logged in and created/changed different areas of the system, and if the system has been updated since the writing of this tutorial.  The tutorial's points still hold valid even though the screenshots of the interface may differ from what you see.**
 
