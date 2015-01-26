@@ -18,7 +18,13 @@ By clicking on `Authentication and Authorization` on the left hand side you will
 
 *Note: officers you will be shown a list of all members.  To view just your information you must search for your username first.*
 
-If you click on your Username(Andrew ID) you will be brought to a form where you can edit certain information about yourself.  Below a few main fields are pointed out:
+![image](https://cloud.githubusercontent.com/assets/595943/5910190/7994c836-a585-11e4-9429-98c4ff33493b.png)
+
+If you click on your Username(Andrew ID) you will be brought to a form where you can edit certain information about yourself.
+
+![image](https://cloud.githubusercontent.com/assets/595943/5910294/7e73a830-a586-11e4-8004-3eeac12eef43.png)
+
+Below a few main fields are pointed out:
 
 * **magnetic** - If you wish to provide this, you will be able to use club services that use magnetic ID lookup.  This number is listed on the top right of your Student ID.  Note: you must enter your magnetic ID before using the CardReader Project which allows you to use RFID lookup services.  **NOTE: only you can view this field, officers cannot view anyone else's magnetic ID but their own**
 * **rfid** -  If you wish to provide this, you will be able to use club services that use RFID lookup.  Although this field is editable you can only obtain your RFID by using an RFID reader as it is not listed anywhere in textual form.  For this reason, the CardReader Project is offered which uses your Magnetic ID to update your account's RFID when you swipe your card in it.
@@ -29,6 +35,9 @@ When viewing the page where you can edit your information, as described above, o
 
 ## Creating a Project
 ### Overview
+
+![image](https://cloud.githubusercontent.com/assets/595943/5910312/b7fb0a26-a586-11e4-8483-8e679c15b457.png)
+
 By clicking on `Projects` on the left hand side you will see a list of projects you are considered a leader of.  To create a project click the `New Project` button in the upper-right corner of the page.  Do not worry about making sure your project information is perfect before `Save` as you can edit this information later.  If you have completed all fields and would like your project to be displayed on the website please email officers.  If everything looks fine an officer will set your project as viewable, where it will then be viewable by everyone at <https://roboticsclub.org/projects/>.  You can edit your project's information even after it is set to displayable.  If you would like to have your project removed, for whatever reason, please contact officers.
 
 ### Generating a Project Label
@@ -36,8 +45,14 @@ On the page where you can edit your project's information, similar to the sectio
 
 ## Channels
 ### Overview
+
+![image](https://cloud.githubusercontent.com/assets/595943/5910303/91ad2cc8-a586-11e4-8875-359c051b9e23.png)
+
 Channels are the means by which users to projects(UTP) and projects to projects(PTP) can interact with one another.  They are described in greater detail at [[Getting Started: API]] however since they are accessible by all members they are briefly mentioned here.  Channels can be written and read to by any user(using the Admin interface) or project(using the API).  The purpose of channels is to provide a lightweight generic system that data can be exchanged through whether the host system is a browser, Arduino, Embedded Linux board, etc.  For example, any value the `clock` channel is set to will be flashed on the clock.  Please consult each channel's `description` field for details about what each project reading or writing to the channel is using it for.  
 
 ##API Request Log
 ### Overview
+
+![image](https://cloud.githubusercontent.com/assets/595943/5910316/c710c53c-a586-11e4-9091-e8c693e29d63.png)
+
 For more details please visit [[Getting Started: API]].  Whenever a *special request* is made to the API such as a RFID or Magnetic Lookup, or User Email it is logged via an APIRequest object.  You may have noticed one of the fields when viewing your user information is `Club Activity` which displayed your most recent events in the club.  Here all the events are shown.
