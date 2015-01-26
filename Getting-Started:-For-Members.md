@@ -22,7 +22,7 @@ By clicking on `Authentication and Authorization` on the left hand side you will
 
 If you click on your Username(Andrew ID) you will be brought to a form where you can edit certain information about yourself.
 
-![image](https://cloud.githubusercontent.com/assets/595943/5910294/7e73a830-a586-11e4-8004-3eeac12eef43.png)
+![image](https://cloud.githubusercontent.com/assets/595943/5910331/ef16b0a0-a586-11e4-8c32-f99a4a282aa2.png)
 
 Below a few main fields are pointed out:
 
