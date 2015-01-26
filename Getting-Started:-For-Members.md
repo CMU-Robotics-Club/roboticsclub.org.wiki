@@ -28,7 +28,8 @@ Below a few main fields are pointed out:
 
 * **magnetic** - If you wish to provide this, you will be able to use club services that use magnetic ID lookup.  This number is listed on the top right of your Student ID.  
 
-![image](https://libwebspace.library.cmu.edu/libraries-and-collections/Services/find-pin-faq.gif)
+![image](https://cloud.githubusercontent.com/assets/595943/5910788/ffc89800-a58b-11e4-8183-8abdafda0f28.png)
+
 
 Note: you must enter your magnetic ID before using the CardReader Project which allows you to use RFID lookup services.  **NOTE: only you can view this field, officers cannot view anyone else's magnetic ID but their own**
 * **rfid** -  If you wish to provide this, you will be able to use club services that use RFID lookup.  Although this field is editable you can only obtain your RFID by using an RFID reader as it is not listed anywhere in textual form.  For this reason, the CardReader Project is offered which uses your Magnetic ID to update your account's RFID when you swipe your card in it.
