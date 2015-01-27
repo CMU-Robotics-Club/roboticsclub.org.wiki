@@ -28,7 +28,7 @@ If you click on your Username(Andrew ID) you will be brought to a form where you
 
 Below a few main fields are pointed out:
 
-* **magnetic** - If you wish to provide this, you will be able to use club services that use magnetic ID lookup.  This number is listed on the top right of your Student ID.  
+* **magnetic** - If you wish to provide this, you will be able to use club services that use magnetic ID lookup.  This 9 digit ID is listed on the middle right of your Student ID.  
 
 ![image](https://cloud.githubusercontent.com/assets/595943/5910788/ffc89800-a58b-11e4-8183-8abdafda0f28.png)
 
