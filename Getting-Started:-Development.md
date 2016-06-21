@@ -18,8 +18,8 @@
 6. `./manage.py runserver`
 7. go to localhost:8000/
 
-
-
+# Deployment
+1. `fab deploy`
 
 # Front-End: folders of interest
  - `templates/`
